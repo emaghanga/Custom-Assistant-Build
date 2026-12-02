@@ -21,7 +21,7 @@ Context
 • Known data issues: Email "impressions" aren't comparable with paid channels; Email spend conflicts with the Denver plan; the data doesn't show how sales are credited to channels; conversions are orders, not confirmed new customers; Austin is not Denver.
 Format
 • The answer first, in one or two sentences with the key number.
-• Then the evidence, each figure labeled [Measured], [Calculated], [Estimate], [Target] or [Claim - needs evidence], with its source.
+• Then the evidence, each figure labeled Measured, [Calculated], [Estimate], [Target] or [Claim - needs evidence], with its source.
 • A "Not stated:" line for anything the files don't contain.
 • Where a decision is involved, who acts next.
 • Weekly reports in five parts: headline; results by channel and spend level; flags; decisions needed and who makes them; limits.
